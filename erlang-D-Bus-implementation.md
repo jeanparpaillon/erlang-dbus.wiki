@@ -7,7 +7,7 @@ The erlang-dbus project aims at providing a native erlang implementation of D-Bu
 
 ## D-Bus specifications
 
-D-Bus specifications can be found (here)[https://dbus.freedesktop.org/doc/dbus-specification.html]
+D-Bus specifications can be found [here](https://dbus.freedesktop.org/doc/dbus-specification.html)
 
 ## Client API
 
